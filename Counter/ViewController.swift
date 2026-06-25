@@ -19,6 +19,10 @@ class ViewController: UIViewController {
     var counterAmount: Int = 0
     var history: String = "История изменений:"
     
+    let dateFormatter = DateFormatter()
+
+    let date = Date()
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
@@ -29,33 +33,38 @@ class ViewController: UIViewController {
         counterReset.setTitle("RESET", for: .normal)
         counterPlus.backgroundColor = .red
         counterMinus.backgroundColor = .blue
+        
+        dateFormatter.dateStyle = .medium
+        dateFormatter.timeStyle = .medium
+        dateFormatter.locale = Locale(identifier: "ru_RU")
     }
 
     @IBAction func tapPlus(_ sender: Any) {
         counterAmount += 1
         counterLabel.text = "Значение счётчика: \(counterAmount)"
-        // не придумал как избавится от +0000 в конце даты
-        counterTextView.text = counterTextView.text + "\n" + "\(Date()): " + "значение изменено на +1"
+        // после просмотра подсказки разобрался как красиво представить дату и время
+        counterTextView.text = counterTextView.text + "\n" + "\(dateFormatter.string(from: date)): " + "значение изменено на +1"
+        
     }
     
     @IBAction func tapMinus(_ sender: Any) {
         if counterAmount > 0 {
             counterAmount -= 1
             counterLabel.text = "Значение счётчика: \(counterAmount)"
-            counterTextView.text = counterTextView.text + "\n" + "\(Date()): " + "значение изменено на -1"
+            counterTextView.text = counterTextView.text + "\n" + "\(dateFormatter.string(from: date)): " + "значение изменено на -1"
         } else {
-            counterTextView.text = counterTextView.text + "\n" + "\(Date()): " + "попытка уменьшить значение счётчика ниже 0"
+            counterTextView.text = counterTextView.text + "\n" + "\(dateFormatter.string(from: date)): " + "попытка уменьшить значение счётчика ниже 0"
         }
     }
     
     @IBAction func tapReset(_ sender: Any) {
         counterAmount = 0
         counterLabel.text = "Значение счётчика: 0"
-        counterTextView.text = counterTextView.text + "\n" + "\(Date()): " + "значение сброшено"
+        counterTextView.text = counterTextView.text + "\n" + "\(dateFormatter.string(from: date)): " + "значение сброшено"
     }
     
     @IBAction func tapClearHistory(_ sender: Any) {
-        counterTextView.text = "История изменений:" + "\n" + "\(Date()): " + "история очищена"
+        counterTextView.text = "История изменений:" + "\n" + "\(dateFormatter.string(from: date)): " + "история очищена"
     }
     
 }
