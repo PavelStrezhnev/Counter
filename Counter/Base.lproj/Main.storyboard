@@ -21,7 +21,7 @@
                                 <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
                                 <subviews>
                                     <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nER-Ih-gSx">
-                                        <rect key="frame" x="202" y="101" width="151" height="63"/>
+                                        <rect key="frame" x="202" y="101" width="159" height="63"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
                                         <color key="backgroundColor" systemColor="systemRedColor"/>
                                         <state key="normal" title="Button"/>
@@ -29,11 +29,11 @@
                                             <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         </buttonConfiguration>
                                         <connections>
-                                            <action selector="tapPlus:" destination="BYZ-38-t0r" eventType="touchUpInside" id="wQf-VP-hdT"/>
+                                            <action selector="didTapPlus:" destination="BYZ-38-t0r" eventType="touchUpInside" id="8n2-54-1Yd"/>
                                         </connections>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WIo-8z-AyR">
-                                        <rect key="frame" x="8" y="101" width="151" height="63"/>
+                                        <rect key="frame" x="0.0" y="101" width="159" height="63"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
                                         <color key="backgroundColor" systemColor="systemBlueColor"/>
                                         <state key="normal" title="Button"/>
@@ -41,18 +41,18 @@
                                             <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         </buttonConfiguration>
                                         <connections>
-                                            <action selector="tapMinus:" destination="BYZ-38-t0r" eventType="touchUpInside" id="3sU-Ke-6z6"/>
+                                            <action selector="didTapMinus:" destination="BYZ-38-t0r" eventType="touchUpInside" id="KaS-UR-oVK"/>
                                         </connections>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jAZ-OI-Ssk">
-                                        <rect key="frame" x="8" y="14" width="345" height="64"/>
+                                        <rect key="frame" x="0.0" y="14" width="361" height="64"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
                                         <color key="backgroundColor" systemColor="systemGreenColor"/>
                                         <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <state key="normal" title="Button"/>
                                         <buttonConfiguration key="configuration" style="plain" title="RESET"/>
                                         <connections>
-                                            <action selector="tapReset:" destination="BYZ-38-t0r" eventType="touchUpInside" id="y3W-cC-RWf"/>
+                                            <action selector="didTapReset:" destination="BYZ-38-t0r" eventType="touchUpInside" id="u1i-Ju-1Yk"/>
                                         </connections>
                                     </button>
                                 </subviews>
@@ -74,23 +74,22 @@
                                 <rect key="frame" x="16" y="188" width="361" height="434"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
                                 <subviews>
-                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="pat-er-Vw4">
-                                        <rect key="frame" x="8" y="8" width="345" height="375"/>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" text="История изменений:" translatesAutoresizingMaskIntoConstraints="NO" id="pat-er-Vw4">
+                                        <rect key="frame" x="7" y="10" width="343" height="374"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
-                                        <string key="text">Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.</string>
                                         <color key="textColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                         <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
                                     </textView>
                                     <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="YJz-nX-acI">
                                         <rect key="frame" x="232" y="391" width="121" height="35"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
                                         <color key="backgroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                         <state key="normal" title="Button"/>
                                         <buttonConfiguration key="configuration" style="plain" title="Clear history"/>
                                         <connections>
-                                            <action selector="tapClearHistory:" destination="BYZ-38-t0r" eventType="touchUpInside" id="O0b-kf-Rtq"/>
+                                            <action selector="didTapResetHistory:" destination="BYZ-38-t0r" eventType="touchUpInside" id="L53-ID-26C"/>
                                         </connections>
                                     </button>
                                 </subviews>
@@ -101,12 +100,12 @@
                         <color key="backgroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                     </view>
                     <connections>
-                        <outlet property="buttonClearHistory" destination="YJz-nX-acI" id="uU7-4x-1ui"/>
-                        <outlet property="counterLabel" destination="Rx3-fP-REu" id="coA-mh-N9N"/>
-                        <outlet property="counterMinus" destination="WIo-8z-AyR" id="M9X-a4-oGC"/>
-                        <outlet property="counterPlus" destination="nER-Ih-gSx" id="l47-Vc-iay"/>
-                        <outlet property="counterReset" destination="jAZ-OI-Ssk" id="fY9-2i-UPH"/>
-                        <outlet property="counterTextView" destination="pat-er-Vw4" id="ljV-2i-69r"/>
+                        <outlet property="counterLabel" destination="Rx3-fP-REu" id="awg-LE-n6x"/>
+                        <outlet property="counterTextView" destination="pat-er-Vw4" id="fwG-cp-dO7"/>
+                        <outlet property="didTapClearHistoryButton" destination="YJz-nX-acI" id="Dro-fh-dCK"/>
+                        <outlet property="didTapDecrementButton" destination="WIo-8z-AyR" id="wlc-8z-ytU"/>
+                        <outlet property="didTapIncrementButton" destination="nER-Ih-gSx" id="j1G-4s-Xcu"/>
+                        <outlet property="didTapResetButton" destination="jAZ-OI-Ssk" id="rw1-f2-3vJ"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
